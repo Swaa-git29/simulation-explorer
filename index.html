@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('.html')) { window.location.replace(window.location.pathname + '/'); }</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation Hypothesis | Cosmology Research Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Professional Header -->
+        <header id="main-nav">
+            <div class="logo">SIM-RESEARCH.EDU</div>
+            <div class="anomaly-counter">ANOMALIES DETECTED: <span id="glitch-count">0</span></div>
+        </header>
+
+        <!-- Main Content (Reality Layer) -->
+        <main id="reality-layer">
+            <section id="intro">
+                <h1>Is the Universe a Simulation?</h1>
+                <p>Exploring the intersection of information theory, quantum mechanics, and the fundamental limits of our physical reality.</p>
+            </section>
+
+            <!-- Evidence Sections -->
+            <section class="evidence-grid">
+                <div class="evidence-card" id="planck-section">
+                    <h3>The Planck Length</h3>
+                    <p>The universe has a minimum resolution. Like a pixel in a digital display, space cannot be divided beyond 1.6 x 10⁻³⁵ meters.</p>
+                    <div class="pixel-zoom">
+                        <div class="pixel-box"></div>
+                    </div>
+                </div>
+
+                <div class="evidence-card" id="quantum-section">
+                    <h3>Quantum Superposition</h3>
+                    <p>Particles exist in multiple states until observed. This mirrors how a game engine only renders the world where the player is looking.</p>
+                    <div class="observer-lab">
+                        <div id="particle"></div>
+                        <button id="observe-btn">OBSERVE PARTICLE</button>
+                    </div>
+                </div>
+
+                <div class="evidence-card" id="fine-tuning">
+                    <h3>The Fine-Tuning Problem</h3>
+                    <p>The constants of physics are perfectly adjusted for life. Adjust one value, and the simulation collapses.</p>
+                    <div class="constant-sliders">
+                        <div class="slider-group">
+                            <label>Gravity (G)</label>
+                            <input type="range" min="0" max="200" value="100" class="phys-slider">
+                        </div>
+                        <div class="slider-group">
+                            <label>Electromagnetism</label>
+                            <input type="range" min="0" max="200" value="100" class="phys-slider">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Code Reality Toggle -->
+            <div class="code-toggle-wrapper">
+                <button id="toggle-source">VIEW SOURCE OF REALITY</button>
+            </div>
+        </main>
+
+        <!-- The Code Layer (Hidden initially) -->
+        <div id="code-layer" class="hidden">
+            <div class="editor-header">reality_engine.js - Simulation Controller</div>
+            <div class="editor-content">
+                <pre><code>
+<span class="keyword">function</span> <span class="func">simulatePhysics</span>(constants) {
+    <span class="comment">// Define fundamental parameters</span>
+    <span class="keyword">const</span> GRAVITY = constants.G || <span class="number">6.67430e-11</span>;
+    <span class="keyword">const</span> C = <span class="number">299792458</span>; <span class="comment">// Max rendering speed</span>
+
+    <span class="keyword">if</span> (observed) {
+        <span class="func">collapseWavefunction</span>(particle);
+    } <span class="keyword">else</span> {
+        <span class="func">processProbabilities</span>();
+    }
+
+    <span class="comment">// Rendering loop for local cluster</span>
+    <span class="keyword">while</span> (entropy < <span class="number">1.0</span>) {
+        <span class="func">updateEntropy</span>();
+    }
+}
+                </code></pre>
+            </div>
+        </div>
+
+        <!-- Debugger Glitch Overlay -->
+        <div id="debugger-overlay" class="hidden">
+            <div class="debug-log">
+                <div>[SYSTEM] USER_INTERACTION_DETECTED</div>
+                <div>[SYSTEM] SCROLL_COORD: 1042px</div>
+                <div>[SYSTEM] HEARTRATE_EST: 74 BPM</div>
+                <div>[WARNING] MEMORY_LEAK_IN_REALITY_BUFFER</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
